@@ -86,3 +86,22 @@
 | YGNSSMK2-XXXXXX
 | 
 |}
+=== Section : SPA ===
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! field
+! definition
+! default
+|-
+| elevation
+| system elevation in meters
+| 0.0
+|-
+| time_zone
+| not used
+| 
+|}
+
+=== Section : GPS ===
+Latitude and longitude -in decimal degrees- default values (in case of no GPS signal).
+Note : those values will be reported in metadata.txt (see section metadata).
