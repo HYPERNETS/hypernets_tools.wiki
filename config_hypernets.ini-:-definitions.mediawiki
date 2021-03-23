@@ -1,0 +1,88 @@
+== config_hypernets.ini : definitions ==
+=== Section : general ===
+
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! field
+! definition
+! values
+! default
+! note
+|-
+| keep_pc
+| state of the system at the end of the sequence
+| on / off
+| off
+| 
+|-
+| start_sequence
+| start or no the sequence every time the system is turned on
+| yes / no
+| yes
+| 
+|-
+| sequence_file
+| which protocol file to follow
+| relative/path/to/sequence.csv
+| hypernets/resources/sequences_samples/sequence_land_STD.csv<br />hypernets/resources/sequences_samples/sequence_water_STD.csv
+| 
+|-
+| bypass_yocto
+| (debug option : ignore this field)
+| no
+| no
+| 
+|-
+| hypstar_port
+| path to the hypstar device
+| /dev/radiometer0 ; /dev/ttyUSB5 ; /dev/ttyUSBX
+| /dev/radiometer0
+| Should be used with 04_configure_ports.sh<br />see : https://github.com/HYPERNETS/hypernets_tools/pull/2#issuecomment-756184999
+|-
+| baudrate
+| speed communication between the host system and the instrument
+| 115200, 460800, 921600, 3000000, 6000000, 8000000
+| 3000000
+| 
+|-
+| loglevel
+| Set the log verbosity of the communication with the instrument
+| ERROR (only errors are reported on stderr); <br />INFO  (stdout + stderr); <br />DEBUG (driver command execution printout to stdout); <br />TRACE (low level communication bytes are printed to stdout)
+| ERROR
+| 
+|-
+| webcam_sky<br />webcam_site
+| credentials (user/pass) + IP address of the webcams
+| USER:PASS_1@ip_cam_sky<br />USER:PASS_2@ip_cam_site
+| installer:password1@10.42.0.X<br />installer:password2@10.42.0.Y
+| Use a Windows machine to set-up camera thanks to the provided software<br />(see also : https://github.com/HYPERNETS/hypernets_tools/issues/35)
+|}
+
+=== Section : yoctopuce ===
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! field
+! definition
+! default
+! note
+|-
+| yoctopuce_ip
+| Yocto-Pictor IP
+| 10.42.0.X
+| See Hypernets Quick Start section : 2.3.2
+|-
+| yocto_prefix1
+| Yocto-Pictor Serial (relay board)
+| OBSVLFR1-XXXXXX
+| 
+|-
+| yocto_prefix2
+| Yocto-Pictor-Wifi Serial
+| OBSVLFR2-XXXXXX
+| 
+|-
+| yocto_gps
+| Yocto-GPS-V2 Serial
+| YGNSSMK2-XXXXXX
+| 
+|}
