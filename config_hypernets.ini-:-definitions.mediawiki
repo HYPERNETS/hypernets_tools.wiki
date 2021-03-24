@@ -53,8 +53,8 @@
 |-
 | webcam_sky<br />webcam_site
 | credentials (user/pass) + IP address of the webcams
-| USER:PASS_1@ip_cam_sky<br />USER:PASS_2@ip_cam_site
-| installer:password1@10.42.0.X<br />installer:password2@10.42.0.Y
+| USER:PASS_1<span>@</span>ip_cam_sky<br />USER:PASS_2<span>@</span>ip_cam_site
+| installer:password1<span>@</span>10.42.0.X<br />installer:password2<span>@</span>10.42.0.Y
 | Use a Windows machine to set-up camera thanks to the provided software<br />(see also : https://github.com/HYPERNETS/hypernets_tools/issues/35)
 |}
 
@@ -136,6 +136,6 @@ Note : those values will be reported in metadata.txt (see section metadata).
 | remote_ssh_port
 | ssh port used to connect from the server to the host system
 | 20213
-| use ssh -p 20213 rugged_pc_user@127.0.0.1 to connect<br />
+| use ssh -p 20213 rugged_pc_user<span>@</span>127.0.0.1 to connect<br />
 | 
 |}
