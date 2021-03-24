@@ -105,3 +105,37 @@
 === Section : GPS ===
 Latitude and longitude -in decimal degrees- default values (in case of no GPS signal).
 Note : those values will be reported in metadata.txt (see section metadata).
+
+=== Section : network ===
+{| class="wikitable" 
+|- style="font-weight:bold;"
+! field<br />
+! definition
+! default
+! note<br />
+! 
+|-
+| credentials
+| user account and server name
+| user@server
+| should depends on the site (water/land)
+| 
+|-
+| remote_dir
+| name of the remote directory where data/config/logs are pushed
+| ~/
+| naming convention : ~/XXYY such as :<br />- XX : two first letters of the site name<br />- YY : two first letters of the country-partners name
+| 
+|-
+| ssh_port
+| ssh port used to connect to the server
+| 22
+| 
+| 
+|-
+| remote_ssh_port
+| ssh port used to connect from the server to the host system
+| 20213
+| use ssh -p 20213 rugged_pc_user@127.0.0.1 to connect<br />
+| 
+|}
