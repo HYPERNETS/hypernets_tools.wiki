@@ -87,8 +87,8 @@
 | 
 |}
 === Section : SPA ===
-This section refers to additional options that could be use for Solar Position Algorithm
-ref : https://midcdmz.nrel.gov/spa/
+This section refers to additional options that could be used for Solar Position Algorithm <br />
+see : https://midcdmz.nrel.gov/spa/
 
 {| class="wikitable" 
 |- style="font-weight:bold;"
