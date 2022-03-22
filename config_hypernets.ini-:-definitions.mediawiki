@@ -125,7 +125,7 @@ Note : those values will be reported in metadata.txt (see section metadata).
 | remote_dir
 | name of the remote directory where data/config/logs are pushed
 | ~/
-| naming convention : ~/XXYY such as :<br />- XX : two first letters of the site name<br />- YY : two first letters of the country-partners name
+| naming convention : ~/XXYY such as :<br />- XX : two first letters of the site name<br />- YY : two first letters of the country-site
 |-
 | ssh_port
 | ssh port used to connect to the server
